@@ -1,0 +1,17 @@
+# Ambientes Virtuais e Cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Configurações Locais
+.env
+.vscode/
+.idea/
+
+# Arquivos Gerados
+*.html
+*.puml
+*.json
