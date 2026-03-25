@@ -1,4 +1,4 @@
-# Script de Documentação do Banco de Dados (v2)
+# Script de Documentação do Banco de Dados
 
 Este projeto contém scripts em Python projetados para automatizar a extração e a geração de documentação de metadados e diagramas (PlantUML) de estruturas de banco de dados PostgreSQL. Ele funciona lendo definições de tabelas de arquivos JSON e cruzando essas informações com os metadados extraídos diretamente do banco.
 
